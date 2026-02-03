@@ -111,6 +111,7 @@ public class Main {
             System.out.println("Зарядка завершена досрочно. Текущий заряд: " + charge + "%");
         }
         System.out.println("Общее время зарядки: " + minute + " минут");
+        System.out.println("end");
     }
 }
 
